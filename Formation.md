@@ -12,7 +12,7 @@ This shows a common formation of dancers after they perform one of a variety of 
 
 > < > <
 ```
-While the Dancer Placement can vary quite widely depending on the Call used, the [[Arrangement]] and Sequence may remain the same.
+While the Dancer Placement can vary quite widely depending on the Call used, the [[Arrangement]] and [[Sequence]] may remain the same.
 
 ## From 'Static Square' After Calling 'Heads Lead Left'
 ```
