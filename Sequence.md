@@ -16,7 +16,8 @@ Sequence is denoted by a number 1...4:
 
 0B< 1B> 1G< 2G>
 
-Starting from 3B (Boy from third couple) find [D]iffs for [B] and [G] couple [I]ndexes and see if they all increment by one.
+Starting from 3B (Boy from third couple) find [D]iffs for [B] and [G] couple [I]ndexes 
+and see if they all increment by one.
 
 BI BD GI GD
 3     2
