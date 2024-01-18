@@ -4,20 +4,20 @@ The Arrangement defines the positions of the genders within a [[Formation]].
 If the formation is symmetrical and in sequence then the Arrangement can only be one of 5 Arrangements:
 
 * 0: everyone in Normal/Standard Arrangement (Boy on the left, Girl on the right)
+* 5: (0.5) everyone in Sashayed Arrangement (Girl on the left, Boy on the right)
 * 1: typically boys on or toward the outside
 * 2: typically girls on or toward the outside
 * 3: typically Normal/Standard on or toward the outside
 * 4: typically Sashayed on or toward the outside
-* 5: (0.5) everyone in Sashayed Arrangement (Girl on the left, Boy on the right)
 
 # Common Gender Arrangement
 These can be defined as a common list of [B]oy, [g]irl characters as follows:
 * 0: BgBgBgBg
+* 5: gBgBgBgB
 * 1: BBggBBgg
 * 2: ggBBggBB
 * 3: BggBBggB
 * 4: gBBggBBg
-* 5: gBgBgBgB
 
 # Sampling order examples
 To re-use this list of Arrangements, the order in which the gender of each dancer is sampled has to be different for each Formation.
