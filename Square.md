@@ -1,0 +1,1 @@
+A Square refers to a set of, normally, 8 [[Dancer]]s that the [[Caller]] is calling to.
