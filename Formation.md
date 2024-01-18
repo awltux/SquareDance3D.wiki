@@ -14,14 +14,14 @@ This shows a common formation of dancers after they perform one of a variety of 
 ```
 While the Dancer Placement can vary quite widely depending on the Call used, the [[Arrangement]] and Sequence may remain the same.
 
-## After 'Heads' 'Lead Left'
+## From [[Static Square]] After Calling 'Heads Lead Left'
 ```
 6B> <1g 4B> <3g
 
 7g> <0B 5g> <2B
 ```
 
-## After 'Heads' 'Lead Right'
+## From [[Static Square]] After Calling 'Heads Lead Right'
 ```
 6B> <5g 0B> <3g
 
