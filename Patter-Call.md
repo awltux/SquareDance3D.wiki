@@ -1,4 +1,4 @@
-A Patter Call is part of a [[Tip]] and consists of a [[Sequence]] of [[Calls]] that are generally used to practice Call transitions.
+A Patter Call is part of a [[Tip]] and consists of a [[Sequence]] of [[Call]]s that are generally used to practice Call transitions.
 
 There is no particular structure to a Patter Call, but it will often resolve to a Static Square to allow exploded squares to rejoin.
 
