@@ -1,0 +1,1 @@
+A Dance refers to a gathering of [[Dancer]]s to learn and perform Square Dancing and socialise
