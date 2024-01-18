@@ -1,1 +1,1 @@
-If a Square has Symmetry, then rotating it 180 degrees around its centre point will match its [[Formation]] and [[Arrangement]].
+If a [[Square]] has Symmetry, then rotating it 180 degrees around its centre point will match its [[Formation]] and [[Arrangement]].
