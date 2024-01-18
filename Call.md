@@ -1,6 +1,6 @@
 Each Call defines a set of [[Paths]]s each Dancer should follow when moving from one [[Formation]] to another.
 
-A [[Caller]] uses [[Named Dancers]] to define which [[Dancer]]s should perform the call.
+A [[Caller]] uses [[Named Dancers]] to define which [[Dancer]]s should perform a Call.
 
 # Call Variant
 While a Call represents a single concept, different start and end Formations may cause slight variations in the [[Paths]] used.
