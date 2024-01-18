@@ -1,3 +1,5 @@
+**IMPLEMENTATION SPECIFIC**
+
 A Movement is defined within a [[Path]] and declares how a [[Dancer]] should move from point A to point B.
 
 **Each Movement is relative** to the [[Dancer]]s last Position and Direction.
