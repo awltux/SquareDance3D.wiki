@@ -1,0 +1,1 @@
+A [[Dancer]] stands in a particular Position at the start and end of a [[Call]] and can generally be described using [[FASR]] notation
