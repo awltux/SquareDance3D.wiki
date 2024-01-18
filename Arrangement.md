@@ -20,7 +20,7 @@ These can be defined as a common list of [B]oy, [g]irl characters as follows:
 * 4: gBBggBBg
 
 # Sampling order examples
-To re-use this list of Arrangements, the order in which the gender of each dancer is sampled has to be different for each Formation.
+To re-use this list of Arrangements, the gender sample order has to be deduced for each Formation.
 
 Here are some examples:
 ```
