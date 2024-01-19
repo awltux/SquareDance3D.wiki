@@ -4,7 +4,15 @@ Starting at any point on the Formation, work CCW around the formation taking not
 
 The difference between each step should always increment along the index range for them to be in-sequence.
 
-Sequence is denoted by a number 1...4:
+Sequence is denoted by a number 1..4:
+
+|Boys	          |Girls            |FASR Sequence |
+|-----------------|-----------------|--------------|
+|In sequence      |In sequence      |1|
+|Out of sequence  |Out of sequence  |2|
+|In sequence      |Out of sequence  |3|
+|Out of sequence  |In sequence      |4|
+
 1. Both Boys and Girls are "in sequence"
 2. Both Boys and Girls are "out of sequence"
 3. Boys are "in sequence", Girls are "out of sequence"
