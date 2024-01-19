@@ -2,9 +2,9 @@ Each [[Call]] can start from many different [[Formation]]s. Because of this, the
 
 A 'Call Variant' is used to capture these slight differences.
 
-Each [[Call]] often has a core set of [[Movement]]s within its [[Paths]], with the differences related to:
-* Getting from the start [[Formation]] to the start of the core [[Call]] [[Movements]]
-* Getting from the end of the core [[Call]] [[Movments]] to the end [[Formation]] 
+Each [[Call]] often has a core set of [[Movement]]s within its [[Path]]s, with the differences related to:
+* Getting from the start [[Formation]] to the start of the core [[Call]] [[Movement]]s
+* Getting from the end of the core [[Call]] [[Movement]]s to the end [[Formation]] 
 
 [[Call]] [[Path]]s often, but not always, have a core set of [[Movement]]s that can be shared across all 'Call Variants':
 ```
