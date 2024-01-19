@@ -7,3 +7,14 @@ Each Call Program can build on a previous Call Program.
 Dancers must learn and be proficient with all [[Call]]s in a [[Call Program]] before attempting the next. 
 
 Badges and certificates are used to manage the progression from one Program to another.
+
+# Program Domains
+Call Programs are organised into different Domains that serve different requirements e.g.
+
+* Social Square Dance
+* CallerLab
+* * [B1] Beginner 1
+* * [B2] Beginner 2
+* * [MS] Main Stream
+* * etc...
+* Dutch Square Dance
