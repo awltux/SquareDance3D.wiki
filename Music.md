@@ -25,13 +25,16 @@ Ideally, the vocals should be removed, as these can be confused with the [[Calle
 
 **NOTE**: There are now AI systems that can do [[Vocal Stripping]] extremely well.
 
-## Construction
-For [[Singing Call]]s, the length of the Chorus and Verse ideally need to match the 64 beats that [[Singing Call]]s are designed around.
+## Format
+For [[Singing Call]]s, the length of the Chorus and Verse should ideally match the 7 x 64-beat [[Figure]]s format that [[Singing Call]]s are designed around. Alternatively:
+
+* The [[Singing Call]] is created specifically to match the length of the Music (not 64 beats)
+* The Music is edited/recorded specifically for the [[Singing Call]] format (7 x 64-beats).
 
 ## Legal
 **All Music and its Lyrics are automatically covered by Copyright law**. 
 
-The licence under which it's released will determine where it can be played and how the [[Caller]] must pay for that priviledge.
+The licence under which it's released will determine where it can be played and how the [[Caller]] must pay for that privilege.
 
 The Caller must ensure that either they or the premises they are playing at has all the relevant [[Legal Requirement]]s in place.
 
