@@ -4,10 +4,10 @@ Once the specific [[Formation]], [[Arrangement]], and [[Sequence]] are establish
 
 Relationships in square dancing are denoted by the letters p, c, o, r:
 
-* p - [[Reference Boy]] adjacent to his partner.
-* c - [[Reference Boy]] adjacent to his corner.
-* o - [[Reference Boy]] adjacent to his opposite girl.
-* r - [[Reference Boy]] adjacent to his right-hand girl.
+* p - [[Reference Boy|Relationship#Reference_Boy]] adjacent to his partner.
+* c - [[Reference Boy|Relationship#Reference_Boy]] adjacent to his corner.
+* o - [[Reference Boy|Relationship#Reference_Boy]] adjacent to his opposite girl.
+* r - [[Reference Boy|Relationship#Reference_Boy]] adjacent to his right-hand girl.
 
 # Reference Boy
 The reference boy is the boy dancer of the reference pair.
