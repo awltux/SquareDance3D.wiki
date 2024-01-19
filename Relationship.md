@@ -1,0 +1,13 @@
+Relationship in square dancing refers to how the positioning of dancers is connected within a sequence. This involves understanding how the boy sequence correlates with the girl sequence or how a reference dancer is situated in relation to their partner.
+
+Once the specific [[Formation]], [[Arrangement]], and [[Sequence]] are established, another crucial factor, Relationship, comes into play before executing moves like '[[Allemande Left]]' or '[[Right and Left Grand]]'. To grasp the concept of Relationship, imagine starting with a squared set, where everyone joins hands and circles to the left. Initially, each boy has his partner girl to his right. Now, introduce a [[Call]] like '[[Put The Ladies In And The Men Sashay]]'. Despite the [[Formation]] remaining a circle and the [[Arrangement]] maintaining its alternating pattern (B, G, B, G, etc.), the boys and girls are still "[[in sequence|Sequence]]" (1, 2, 3, 4 moving around the ring in promenade direction). However, each boy no longer has his partner girl to his right. The change lies in the Relationship the [[Dancer]]s have with their partners.
+
+Relationships in square dancing are denoted by the letters p, c, o, r:
+
+* p - [[Reference Boy]] adjacent to his partner.
+* c - [[Reference Boy]] adjacent to his corner.
+* o - [[Reference Boy]] adjacent to his opposite girl.
+* r - [[Reference Boy]] adjacent to his right-hand girl.
+
+# References
+[All8 definition of Relationship](https://www.all8.com/sd/calling/fasr.htm#relationship)
