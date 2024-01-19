@@ -15,7 +15,7 @@ Sequence is denoted by a number 1..4:
 
 # Example
 ```
-3G< 2G> 3B< 2B>
+0G< 3G> 3B< 2B>
 
 0B< 1B> 1G< 2G>
 
