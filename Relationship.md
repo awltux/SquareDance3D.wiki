@@ -13,19 +13,46 @@ Relationships in square dancing are denoted by the letters p, c, o, r:
 The reference boy is the boy dancer of the reference pair.
 
 # Reference Pair
-There are only 4 Formation|Arrangement combinations that there is an agreed Reference Pair and these are still relatively arbitrary. All other Formation|Arrangement combinations don't seem to have agreed upon Reference Pairs.
+There are only 4 Formation|Arrangement combinations that there is an agreed Reference Pair and these are still relatively arbitrary. 
 
-## Facing Lines [0L]
+All other Formation|Arrangement combinations don't seem to have agreed upon Reference Pairs.
+
+NOTE: Each diagram shows two possible pairs as capital letter gender
+
+## Normal|Facing Lines [0L]
 The Left-hand couple
 
-## Box / 8 Chain Thru [0B]
+```
+B>  <g
+G>  <b
+b>  <G
+g>  <B
+```
+
+## Normal|Box / 8 Chain Thru [0B]
 Outside boy and dancer (girl) he is facing
+```
+B> <G  b> <g
+g> <b  G> <B
+```
 
-## R-H 2 Face Lines [0F]
+## Normal|R-H 2 Face Lines [0F]
 The trailing couple
+```
+B>  >g
+G>  >b
+b<  <G
+g<  <B
+```
 
-## Parallel R-H Waves [0W]
-The in facing end (boy) and adjacent dancer (girl)
+## Normal|Parallel R-H Waves [0W]
+The in-facing end (boy) and adjacent dancer (girl)
+```
+B>  >g
+G<  <b
+b>  >G
+g<  <B
+```
 
 # References
 [All8 definition of Relationship](https://www.all8.com/sd/calling/fasr.htm#relationship)
