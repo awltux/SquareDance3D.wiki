@@ -13,11 +13,6 @@ Sequence is denoted by a number 1..4:
 |In sequence      |Out of sequence  |3|
 |Out of sequence  |In sequence      |4|
 
-1. Both Boys and Girls are "in sequence"
-2. Both Boys and Girls are "out of sequence"
-3. Boys are "in sequence", Girls are "out of sequence"
-4. Boys are "out of sequence", Girls are "in sequence"
-
 # Example
 ```
 3G< 2G> 3B< 2B>
