@@ -9,3 +9,5 @@ These have been termed a [[Call Variant]]s.
 # Call Gate
 Some Calls can only be executed from a particular [[Formation]] if the [[Dancer]]s are in a specific [[Arrangement]], which has to be calculated dynamically as the dancers enter a [[Formation]].
 
+# Resources
+There are [[many resources|Call Resources]] that describe Calls.
