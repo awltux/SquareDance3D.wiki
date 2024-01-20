@@ -29,7 +29,14 @@ If the [[Formation]] is [[symmetrical|Symmetry]] and in [[Sequence]] then the [[
 | 4 | gBBggBBg | typically Sashayed on or toward the outside |
 
 # Arrangement Names
-Some Formations have specific names for its arrangments e.g. the 'Ocean Wave' has an Arrangement order of [1 2 0 3 5 6 4 7] and produces the following terms for each Formation|Arrangemnt combination:
+Some combinations of [[Formation]] and [[Arrangement]] (i.e a [[FASR]] [[Setup]]) have specific names e.g. if the 'Ocean Wave' [[Formation]] has a 'Normal' Dancer order as follows:
+
+```
+^G7 vB4 ^B6 vG5
+
+vG1 ^B2 vB0 ^G3
+```
+then the following terms can be used to describe how to form-up the Arrangement variations.
 
 | Arrangement | Name |
 |-|-|
