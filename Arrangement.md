@@ -19,6 +19,21 @@ These can be defined as a common list of [B]oy, [g]irl characters as follows:
 * 3: BggBBggB
 * 4: gBBggBBg
 
+# Arrangement Names
+Some Formations have specific names for its arrangments e.g. the 'Ocean Wave' has an Arrangement order of [1 2 0 3 5 6 4 7] and produces the following terms for each Formation|Arrangemnt combination:
+
+| Arrangement | Name |
+|-|-|
+|0|Ocean Wave GBBG|
+|5|Ocean Wave BGGB|
+|1|Ocean Wave BGBG|
+|2|Ocean Wave GBGB|
+|3|Ocean Wave GGBB|
+|4|Ocean Wave BBGG|
+
+These are a little counter intuitive, but are useful names when Squaring up a set in a particular setup
+
+
 # Sampling order examples
 To re-use this list of Arrangements, the gender sample order has to be deduced for each Formation.
 
