@@ -1,23 +1,32 @@
-The Arrangement defines the positions of the genders within a [[Formation]].
+The Arrangement defines the gender of the [[Dancer]]s within a [[Formation]].
+
+The current [[Arrangement]] must be calculated call-by-call, as it's dependent on the previous [[Call]]s the [[Dancer]]s have executed.
+
+* Some combinations of Formations & Arrangement (i.e. a [[Setup]]) have well-known names e.g. 'Right-Hand Ocean Waves BGGB'
+* Some Calls can only be performed from a specific [[Setup]]. 
+* Some Calls can only be performed from a specific [[Setup]] and [[Call Program]] 
+
+e.g. from [CallerLab: ABBREVIATED DEFINITIONS for BASIC and MAINSTREAM SQUARE DANCING](https://callerlab.org/download/abbreviated-definitions-13-05-30/?wpdmdl=7561&refresh=65abc9248f6ce1705756964)
+
+```
+...
+Courtesy Turn
+
+Starting formation: Couple (at Basic and Mainstream, a Normal Couple only), or a man and a woman who are facing
+...
+```
 
 # Common Arrangement Types
-If the formation is symmetrical and in sequence then the Arrangement can only be one of 5 Arrangements:
+If the [[Formation]] is [[symmetrical|Symmetry]] and in [[Sequence]] then the [[Arrangement]] can only be one of 5 Arrangements:
 
-* 0: everyone in Normal/Standard Arrangement (Boy on the left, Girl on the right)
-* 5: (0.5) everyone in Sashayed Arrangement (Girl on the left, Boy on the right)
-* 1: typically boys on or toward the outside
-* 2: typically girls on or toward the outside
-* 3: typically Normal/Standard on or toward the outside
-* 4: typically Sashayed on or toward the outside
-
-# Common Gender Arrangement
-These can be defined as a common list of [B]oy, [g]irl characters as follows:
-* 0: BgBgBgBg
-* 5: gBgBgBgB
-* 1: BBggBBgg
-* 2: ggBBggBB
-* 3: BggBBggB
-* 4: gBBggBBg
+| Arrangement | [B]oy/[g]irl order | Description |
+|-|-|-|
+| 0 | BgBgBgBg | everyone in Normal/Standard Arrangement (Boy on the left, Girl on the right) |
+| 5 | gBgBgBgB | (0.5) everyone in Sashayed Arrangement (Girl on the left, Boy on the right) |
+| 1 | BBggBBgg | typically boys on or toward the outside |
+| 2 | ggBBggBB | typically girls on or toward the outside |
+| 3 | BggBBggB | typically Normal/Standard on or toward the outside |
+| 4 | gBBggBBg | typically Sashayed on or toward the outside |
 
 # Arrangement Names
 Some Formations have specific names for its arrangments e.g. the 'Ocean Wave' has an Arrangement order of [1 2 0 3 5 6 4 7] and produces the following terms for each Formation|Arrangemnt combination:
