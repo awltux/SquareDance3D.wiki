@@ -13,7 +13,6 @@ The [[Caller]] will first start with a [[Setup]], such as [[Squared Set]], to fo
 
 The [[Caller]] then orchestrates [[Dancer]]s by calling a [[Sequence]] of [[Call]]s.
 
-# Arrangement
-The Gender of each [[Dancer]] in a [[Formation]] defines the [[Arrangement]]. 
+
 
 
