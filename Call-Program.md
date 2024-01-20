@@ -11,10 +11,10 @@ Badges and certificates are used to manage the progression from one Program to a
 # Program Domains
 Call Programs are organised into different Domains that serve different requirements e.g.
 
-* Social Square Dance
-* CallerLab (Contains a progression of Call Programs, each building on the last)
-* * [B1] Beginner 1
-* * [B2] Beginner 2
-* * [MS] Main Stream
-* * etc...
-* Dutch Square Dance
+* [Social Square Dance](https://callerlab.org/dance-programs/social-square-dancing/)
+* [CallerLab](https://knowledge.callerlab.org/programdocuments/) (Contains a progression of Call Programs, each building on the last)
+  * [B1] Beginner 1
+  * [B2] Beginner 2
+  * [MS] MainStream
+  * etc...
+* [Dutch Association of Square Dancers](https://squaredance.nl/en/home-english/) (I think they have their own program).
