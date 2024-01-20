@@ -2,7 +2,7 @@ Domain-driven design (DDD) is a major [software design](https://en.wikipedia.org
 
 This Wiki tries to capture and explain the domain specific language used in [[Square Dancing|Square Dance]].
 
-_**Caveat**_: Since I'm a complete novice to [[Square Dance]], there could be many invalid assumptions, but I'm hoping that the Square Dance community will provide feedback and corrections in the comments.
+_**Caveat**_: Since I'm a complete novice to [[Square Dance]], there could be many invalid assumptions, but I'm hoping that the Square Dance community will provide feedback and corrections in the [Discussions Tab](https://github.com/awltux/SquareDance3D/discussions).
 
 # Basics
 [[Square Dance]] has a person called a [[Caller]] and a set of [[Dancer]]s. 
