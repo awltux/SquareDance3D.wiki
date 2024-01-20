@@ -12,7 +12,7 @@ Badges and certificates are used to manage the progression from one Program to a
 Call Programs are organised into different Domains that serve different requirements e.g.
 
 * Social Square Dance
-* CallerLab
+* CallerLab (Contains a progression of Call Programs, each building on the last)
 * * [B1] Beginner 1
 * * [B2] Beginner 2
 * * [MS] Main Stream
