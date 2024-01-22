@@ -13,8 +13,8 @@ NOTE: Other than the Boy/Girl, roles may only 'stick' for the Boys as the **Girl
 * No matter the actual gender of the dancers, those who initially squared up on the left-side of each couple will play the role of Boys; right-side dancers will play the role of Girls.
 
 ## Heads/Sides
-* Heads: The two opposing couples facing toward or away from the caller. 
-* Sides: The two opposing couples standing perpendicular to the caller.
+* Heads: The two opposing couples facing toward or away from the caller (Same as Couples #1 and #3). 
+* Sides: The two opposing couples standing perpendicular to the caller (Same as Couples #2 and #4).
 
 ### NOTES:
 * **[[Boy]]s retain their Head or Side identity established when they first squared up.**
