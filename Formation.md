@@ -1,4 +1,6 @@
 A [[Formation]] defines the [[Position]] and [[Direction]] of each [[Dancer]] at the start and end of a [[Call]].
+A full [[Formation]] describes a complete [[Square]] while others describe a subset of the [[Square]], usually an even number of dancers e.g. 2, 4 or 6. A full formation can therefore have many sub-formations that reference the positions of the full formation. 
+Within each formation, each dancer will have different relationships with other dancers and roles they have while in that Formation. 
 
 Many [[Formation]]s are named.
 
