@@ -16,7 +16,7 @@ They generally have the following prescribed structure:
 * 7 Closing Figure
 * Song Ending
 
-Each of the numbered items is a [[Sequence]] that is **generally 64 [[Beat]]s long**.
+Each of the numbered items is a [[Call Sequence]] that is **generally 64 [[Beat]]s long**.
 
 # Song Introduction/Ending
 This is not really part of the Singing Call, but there is often an instrumental lead-in and lead-out to the Music
