@@ -25,5 +25,5 @@ This is not really part of the Singing Call, but there is often an instrumental 
 A Sequence of Calls that bring the dancers back to where they started. They are often all the same, but can be different.
 
 # First/Second/Third/Fourth Figures
-A [[Sequence]] of [[Call]]s that brings the [[Boy]] [[Dancer]]s back to where they started but with their [[Girl]] moved counter-clockwise onto the next [[Boy]]. The [[Sequence]] of [[Call]]s are nearly always the same for each of these [[Figure]]s
+A [[Call Sequence]] that brings the [[Boy]] [[Dancer]]s back to where they started but with their [[Girl]] moved counter-clockwise onto the next [[Boy]]. The [[Call Sequence]] is nearly always the same for each of these [[Figure]]s
 
