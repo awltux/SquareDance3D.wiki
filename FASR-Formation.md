@@ -26,7 +26,7 @@ A Formation is just one element of a [[FASR]] [[Setup]].
 
 Most [[Call]]s only require a Start Formation to be executed, so the transition from one [[Call]] to another can be quite flexible.
 
-Some [[Call]]s require the [[Dancer]]s to have more elements of [[FASR]] before the [[Call]] can be executed e.g. an [[Arrangement]]
+Some [[Call]]s require the [[Dancer]]s to have more elements of [[FASR]] before the [[Call]] can be executed e.g. an [[Arrangement|FASR Arrangement]]
 
 NOTE: The [[Dancer]]s gender or placement within the Formation is not relevant to a Formation.
 
@@ -38,12 +38,12 @@ This shows a common Formation of [[Dancer]]s after they perform one of a variety
 
 > < > <
 ```
-While the [[Dancer]] Placement can vary quite widely depending on the [[Call]] used, the [[Arrangement]] and [[Sequence]] may remain the same.
+While the [[Dancer]] Placement can vary quite widely depending on the [[Call]] used, the [[Arrangement|FASR Arrangement]] and [[Sequence|FASR Sequence]] may remain the same.
 
 ## From 'Static Square' After Calling 'Heads Lead Left'
-* Normal [[Arrangement]]: BgBgBgBgBg
-* Boys in-[[Sequence]]:      0B -> 2B -> 4B -> 6B
-* Girls out-of-[[Sequence]]: 7g -> 5g -> 3g -> 1g
+* Normal [[Arrangement|FASR Arrangement]]: BgBgBgBgBg
+* Boys in-[[Sequence|FASR Sequence]]:      0B -> 2B -> 4B -> 6B
+* Girls out-of-[[Sequence|FASR Sequence]]: 7g -> 5g -> 3g -> 1g
 ```
 6B> <1g 4B> <3g
 
@@ -51,9 +51,9 @@ While the [[Dancer]] Placement can vary quite widely depending on the [[Call]] u
 ```
 
 ## From 'Static Square' After Calling 'Heads Lead Right'
-* Normal [[Arrangement]]: BgBgBgBgBg
-* Boys out-of-[[Sequence]]: 6B -> 4B -> 2B -> 0B
-* Girls in-[[Sequence]]:    1g -> 3g -> 5g -> 7g
+* Normal [[Arrangement|FASR Arrangement]]: BgBgBgBgBg
+* Boys out-of-[[Sequence|FASR Sequence]]: 6B -> 4B -> 2B -> 0B
+* Girls in-[[Sequence|FASR Sequence]]:    1g -> 3g -> 5g -> 7g
 ```
 6B> <5g 0B> <3g
 
