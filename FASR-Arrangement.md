@@ -1,6 +1,6 @@
-The Arrangement defines the gender of the [[Dancer]]s within a [[Formation]].
+The Arrangement defines the gender of the [[Dancer]]s within a [[FASR Formation]].
 
-The current [[Arrangement]] must be calculated call-by-call, as it's dependent on the previous [[Call]]s the [[Dancer]]s have executed.
+The current [[FASR Arrangement]] must be calculated call-by-call, as it's dependent on the previous [[Call]]s the [[Dancer]]s have executed.
 
 * Some combinations of Formations & Arrangement (i.e. a [[Setup]]) have well-known names e.g. 'Right-Hand Ocean Waves BGGB'
 * Some Calls can only be performed from a specific [[Setup]]. 
@@ -17,7 +17,7 @@ Starting formation: Couple (at Basic and Mainstream, a Normal Couple only), or a
 ```
 
 # Common Arrangement Types
-If the [[Formation]] is [[symmetrical|Symmetry]] and in [[Sequence]] then the [[Arrangement]] can only be one of 5 Arrangements:
+If the [[Formation|FASR Formation]] is [[symmetrical|Symmetry]] and in [[Sequence|FASR Sequence]] then the [[Arrangement|FASR Arrangement]] can only be one of 5 Arrangements:
 
 | Arrangement | [B]oy/[g]irl order | Description |
 |-|-|-|
@@ -29,7 +29,7 @@ If the [[Formation]] is [[symmetrical|Symmetry]] and in [[Sequence]] then the [[
 | 4 | gBBggBBg | typically Sashayed on or toward the outside |
 
 # Arrangement Names
-Some combinations of [[Formation]] and [[Arrangement]] (i.e a [[FASR]] [[Setup]]) have specific names e.g. if the 'Ocean Wave' [[Formation]] has a 'Normal' Dancer order as follows:
+Some combinations of [[Formation|FASR Formation]] and [[Arrangement|FASR Arrangement]] (i.e a [[FASR]] [[Setup]]) have specific names e.g. if the 'Ocean Wave' [[Formation|FASR Formation]] has a 'Normal' Dancer order as follows:
 
 ```
 ^G7 vB4 ^B6 vG5
