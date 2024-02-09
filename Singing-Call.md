@@ -1,4 +1,4 @@
-A Singing Call is a predefined [[Sequence]] of [[Call]]s that are performed to a particular music track. 
+A Singing Call is a predefined [[Call Sequence]] that is performed to a particular music track. 
 
 They are often easier than [[Patter Call]]s and may be well known to the [[Square]].
 
