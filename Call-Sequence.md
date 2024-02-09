@@ -1,0 +1,1 @@
+A Call Sequence is a collection of [[Call]]s that start and end in a [[Squared Set]] 
