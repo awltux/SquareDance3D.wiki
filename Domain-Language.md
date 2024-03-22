@@ -13,7 +13,7 @@ The [[Caller]] will first start with a [[Setup]], such as [[Squared Set]], to fo
 
 The [[Caller]] then orchestrates [[Dancer]]s by calling a [[Sequence|Call Sequence]] of [[Call]]s either as:
 * A [[Patter Call]]: consisting of many sequences joined together, usually to practice the currently taught moves.
-* A [[Singing Call]]: Consisting of seven 64-beat [[Sequence]]s, formed together in a specific way. 
+* A [[Singing Call]]: Consisting of seven 64-beat [[Sequence|Call Sequence]]s, formed together in a specific way. 
 
 
 
