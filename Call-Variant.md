@@ -1,4 +1,4 @@
-Each [[Call]] can start from many different [[Formation|FASR Formation]]s. Because of this, the [[Path]]s used by the same [[Call]] are slightly different for each [[Formation|FASR Formation]].
+Each [[Call]] can start from many different [[Formation|FASR Formation]]s. Because of this, the [[Path]]s used by the same [[Call]] are slightly different depending on the start and end [[Formation|FASR Formation]]s.
 
 A 'Call Variant' is used to capture these slight differences.
 
